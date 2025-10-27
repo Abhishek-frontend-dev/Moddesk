@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moddesk.in</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body class="bg-gradient-to-br from-[#1D0524] to-[#1A1A2E] h-screen">
+    <section id="home">
+      <div
+        class="hero-container bg-gradient-to-tr from-[#2F244E] to-[#1D0524] w-full p-3"
+      >
+        <nav class=" w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px]  mx-auto p-2 text-sm  lg:text-lg md:text-lg text-amber-50 m-5">
+          <ul class="hidden md:flex link-lists justify-between">
+            <li
+              class="hover:border-b-2 border-red-600 hover:transition-all hover:scale-110 transition-all"
+            >
+              <a href="#home">Home</a>
+            </li>
+            <li
+              class="hover:border-b-2 border-red-600 hover:transition-all hover:scale-110 transition-all"
+            >
+              <a href="#why-moddesk">Why Moddesk</a>
+            </li>
+            <li
+              class="hover:border-b-2 border-red-600 hover:transition-all hover:scale-110 transition-all"
+            >
+              <a href="#how-moddesk">How Moddesk</a>
+            </li>
+            <li
+              class="hover:border-b-2 border-red-600 hover:transition-all hover:scale-110 transition-all"
+            >
+              <a href="#gallery-section">Gallery</a>
+            </li>
+            <li
+              class="hover:border-b-2 border-red-600 hover:transition-all hover:scale-110 transition-all"
+            >
+              <a href="#client-section">Clients Review</a>
+            </li>
+            <li
+              class="hover:border-b-2 border-red-600 hover:transition-all hover:scale-110 transition-all"
+            >
+              <a href="#plans-section">Package</a>
+            </li>
+          </ul>
+
+         <!--Mobile Navbar -->
+          <div class="md:hidden mobile flex justify-between relative p-4 bg-gray-900">
+            <h1 class="md:hidden text-2xl text-red-500 font-bold">Moddesk</h1>
+
+            <!-- Mobile Menu Links -->
+            <ul
+              id="mobile-link"
+              class="hidden absolute top-full right-0 w-full bg-white/20 backdrop-blur-md text-white rounded-lg shadow-lg flex-col gap-3 p-4 z-50 transition-all"
+            >
+              <li
+                class="hover:border-b-2 border-red-600 transition-all hover:scale-110"
+              >
+                <a href="#home">Home</a>
+              </li>
+              <li
+                class="hover:border-b-2 border-red-600 transition-all hover:scale-110"
+              >
+                <a href="#why-moddesk">Why Moddesk</a>
+              </li>
+              <li
+                class="hover:border-b-2 border-red-600 transition-all hover:scale-110"
+              >
+                <a href="#how-moddesk">How Moddesk</a>
+              </li>
+              <li
+                class="hover:border-b-2 border-red-600 transition-all hover:scale-110"
+              >
+                <a href="#gallery-section">Gallery</a>
+              </li>
+              <li
+                class="hover:border-b-2 border-red-600 transition-all hover:scale-110"
+              >
+                <a href="#client-section">Clients Review</a>
+              </li>
+              <li
+                class="hover:border-b-2 border-red-600 transition-all hover:scale-110"
+              >
+                <a href="#plans-section">Package</a>
+              </li>
+            </ul>
+
+            <!-- Hamburger Button -->
+          <button id="mobile-menu-btn" class="block md:hidden relative z-50">
+  <span id="hamburger" class="block"><i class="fa-solid fa-bars"></i></span>
+  <span id="close" class="hidden"><i class="fa-solid fa-xmark"></i></span>
+</button>
+
+        </nav>
+
+        <div
+          class=" hero-inner w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-2 md:block lg:flex xl:flex items-center justify-center text-center lg:text-start
+           xl:text-start mt-3 lg:mt-10 lg:mb-10"
+        >
+          <div class="w-full hero-left lg:w-500">
+            <h1
+              class="text-3xl md:text-4xl lg:text-4xl xl:text-5xl text-amber-50"
+            >
+              Build Your Dream Desk With
+              <span class="text-red-500">Moddesk</span>
+            </h1>
+            <p class="text-sm md:text-lg mt-5 me-6 2xl:me-36 text-amber-50">
+              Build your dream desk with us in some cool customize design and
+              the best team and packages we provide full set up and also a user
+              guide or theme picker provide full set up and also a user guide or
+              theme picker
+            </p>
+            <div class="btn mt-8">
+              <button
+                class="cursor-pointer bg-fuchsia-600 rounded-2xl p-2 w-30 md:w-40 text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-fuchsia-500"
+              >
+                Contact
+              </button>
+            </div>
+          </div>
+          <div
+            class="hero-right relative w-full h-64 sm:h-48 md:h-96 overflow-hidden mt-8 lg:mt-0"
+            id="slider"
+          >
+            <img
+              src="moddesk-img/hero-2.jpg"
+              class="absolute inset-0 w-full h-full object-cover rounded-4xl shadow-2xl"
+            />
+            <img
+              src="moddesk-img/hero-img.jpg"
+              class="absolute inset-0 w-full h-full object-cover rounded-4xl shadow-2xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--hero section end-->
+
+    <!--why moddesk section start-->
+
+    <section id="why-moddesk" class="bg-gradient-to-br to-[#1D0524] from-[#151523] w-full mt-[5rem]">
+
+<div class="why-modeskcontainer text-amber-50 w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-4 mt-[5rem] text-center lg:text-start" data-aos = "fade-up">
+  <div class="flex flex-col lg:flex-row">
+<div class="why-left p-2 w-full">
+  <div class="why-header">
+    <h1 class="text-lg 2xl:text-4xl xl:text-3xl md:text-2xl">Why Moddesk</h1>
+    <p class="text-sm md:text-lg xl:text-lg mt-3">Whether you're a creator, coder, gamer, or remote professional — your workspace should inspire you.</p>
+  </div>
+
+  <div class="why-features grid grid-cols-1 md:grid-cols-2 gap-6 mt-[3rem] w-full" >
+  <div class="curated flex items-center gap-5 w-full justify-center md:justify-start text-center md:text-left" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+    <img src="moddesk-img/computer.png" alt="accessories" class="w-13 h-13 p-2 bg-[#f85b5bd3] rounded-2xl hover:bg-red-500 hover:scale-110 cursor-pointer transition-all">
+    <span>
+      <h2 class="lg:text-2xl text-lg">Curated Accessories</h2>
+      <p class="text-sm lg:text-lg">Everything picked for looks<br>and function</p>
+    </span>
+  </div>
+
+  <div class="parsonalizes flex items-center gap-5 w-full justify-center md:justify-start text-center md:text-left" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+    <img src="moddesk-img/personalized.png" alt="personalized" class="w-13 h-13 p-2 bg-[#f85b5bd3] rounded-2xl hover:bg-red-500 hover:scale-110 cursor-pointer transition-all">
+    <span>
+      <h2 class="lg:text-2xl text-lg">Personalized Layouts</h2>
+      <p class="text-sm lg:text-lg">Desk setups matched to<br>your style.</p>
+    </span>
+  </div>
+
+  <div class="handpick flex items-center gap-5 w-full justify-center md:justify-start text-center md:text-left" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+    <img src="moddesk-img/handpick.png" alt="handpick" class="w-13 h-13 p-2 bg-[#f85b5bd3] rounded-2xl hover:bg-red-500 hover:scale-110 cursor-pointer transition-all">
+    <span>
+      <h2 class="lg:text-2xl text-lg">Handpicked Quality Gear</h2>
+      <p class="text-sm lg:text-lg">No junk — only trusted,<br>premium items.</p>
+    </span>
+  </div>
+
+  <div class="flexible flex items-center gap-5 w-full justify-center md:justify-start text-center md:text-left" data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+    <img src="moddesk-img/package.png" alt="package" class="w-13 h-13 p-2 bg-[#f85b5bd3] rounded-2xl hover:bg-red-500 hover:scale-110 cursor-pointer transition-all">
+    <span>
+      <h2 class="lg:text-2xl text-lg">Flexible Packages</h2>
+      <p class="text-sm lg:text-lg">From DIY kits to full-service<br>installations</p>
+    </span>
+  </div>
+</div>
+
+</div>
+<div class="why-right w-full justify-center items-center mt-8 lg:mt-0 lg:w-4xl
+">
+  <div class="relative w-full h-64 sm:h-48 md:h-96 overflow-hidden mt-8 lg:mt-0">
+    <img
+      src="moddesk-img/why-moddesk.jpg"
+      alt="Why Moddesk"
+      class="absolute inset-0 w-full h-full object-cover rounded-2xl shadow-2xl"
+    />
+  </div>
+          </div>
+  </div>
+</div>
+
+    </section>
+
+    <!--why moddesk section end-->
+
+    <!--how moddesk works start here-->
+
+<section id="how-moddesk" class="bg-gradient-to-br to-[#1D0524] from-[#151523] w-full mt-[5rem]">
+<div class="howmoddesk hero-inner w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-4 mt-[5rem] text-center lg:text-start" data-aos = "fade-up">
+
+  <div class="inner text-amber-50 mt-5"><h1 class="text-lg 2xl:text-4xl xl:text-3xl md:text-2xl">How Moddesk Works</h1>
+  
+    <p class="md:text-lg xl:text-lg mt-3">A simple 3-step journey to transform your workspace — from inspiration to installation.</p></div>
+
+  <div class="space-y-13 md:space-y-0 lg:flex md:flex gap-4 lg:gap-[4rem] md:gap-[3rem]  text-amber-50 mt-10 mb-10">
+    <div class="explore bg-gradient-to-br to-[#1D0524] from-[#2F244E] [box-shadow:0px_0px_11.7px_4px_#E834EB] p-4 rounded-2xl cursor-pointer hover:[box-shadow:0px_0px_11px_4px_#c50d98] hover:transition-all hover:transform hover:scale-3d hover:scale-105" data-aos="fade-left"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+       <div class="flex gap-3 items-center"><img src="moddesk-img/compass.png" alt="compass" class="w-10"><h2 class="lg:text-2xl text-lg">Explore Your Style</h2></div>
+      <p class="text-sm lg:text-lg mt-3">Discover curated inspirations, setup themes, and accessories tailored to your workspace.</p>
+    </div>
+
+     <div class="pick-package  bg-gradient-to-br to-[#1D0524] from-[#2F244E] [box-shadow:0px_2px_11.7px_4px_#E834EB] p-4 rounded-2xl cursor-pointer hover:[box-shadow:0px_0px_11px_4px_#c50d98] hover:transition-all hover:transform hover:scale-3d hover:scale-105"data-aos="fade-left"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+       <div class="flex gap-3 items-center"><img src="moddesk-img/picking.png" alt="pick-package" class="w-10"><h2 class="lg:text-2xl text-lg">Pick a Package</h2></div>
+      <p class="text-sm lg:text-lg mt-3">Discover curated inspirations, setup themes, and accessories tailored to your workspace.
+</p>
+    </div>
+
+<div class="desk  bg-gradient-to-br to-[#1D0524] from-[#2F244E] [box-shadow:0px_2px_11.7px_4px_#E834EB] p-4 rounded-2xl cursor-pointer hover:[box-shadow:0px_0px_11px_4px_#c50d98] hover:transition-all hover:transform hover:scale-3d hover:scale-105" data-aos="fade-left"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine">
+       <div class="flex gap-3 items-center"><img src="moddesk-img/office.png" alt="desk" class="w-10"><h2 class="lg:text-2xl text-lg">Enjoy Your Perfect Desk</h2></div>
+      <p class="text-sm lg:text-lg mt-3">Discover curated inspirations, setup themes, and accessories tailored to your workspace.
+</p>
+    </div>
+
+  </div>
+</div>
+</section>
+
+    <!--how moddesk ends here-->
+
+    <!---gallery section start here-->
+
+    <section id="gallery-section" class="bg-gradient-to-br to-[#1D0524] from-[#151523] w-full mt-[5rem]">
+      <div class="gallery-container w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-4 mt-[5rem] text-center lg:text-start" data-aos = "fade-up">
+        <div class="gallery-header text-amber-50 mt-5">
+          <h1 class="text-lg 2xl:text-4xl xl:text-3xl md:text-2xl">Get Inspired </h1>
+    <p class="text-sm md:text-lg xl:text-lg mt-3">Browse our curated gallery of desk setups — where every detail is designed for productivity and style</p>
+        </div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-4 mt-5">
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group" data-aos="zoom-out-up">
+ <a href="moddesk-img/gallery-1.jpg"> <img src="moddesk-img/gallery-1.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+   <a href="moddesk-img/gallery-1.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow"> The Streamer's Throne</h3>
+    <p class="text-lg text-red-200 font-bold mt-2">(Pro Plan⭐)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group" data-aos="zoom-out-up">
+   <a href="moddesk-img/gallery-2.jpg"><img src="moddesk-img/gallery-2.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+  <a href="moddesk-img/gallery-2.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0l̥
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Walnut Minimalist</h3>
+    <p class="text-lg text-red-200 font-bold mt-2">(Basic Plan)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group" data-aos="zoom-out-up">
+  <a href="moddesk-img/gallery-3.jpg"> <img src="moddesk-img/gallery-3.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+   <a href="moddesk-img/gallery-3.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Neon Battle Station</h3>
+    <p class="text-lg text-red-200 font-bold mt-2">(Pro Plan⭐)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group" data-aos="zoom-out-up">
+   <a href="moddesk-img/gallery-4.jpg"><img src="moddesk-img/gallery-4.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+   <a href="moddesk-img/gallery-4.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Ergonomic Executive</h3>
+    <p class="text-lg text-amber-300 font-bold mt-2">(Ultra Plan👑)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group"data-aos="zoom-out-up">
+   <a href="moddesk-img/gallery-5.jpg"><img src="moddesk-img/gallery-5.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+   <a href="moddesk-img/gallery-5.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Creator's Stream Deck</h3>
+    <p class="text-lg text-red-200 font-bold mt-2">(Pro Plan⭐)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group"data-aos="zoom-out-up">
+   <a href="moddesk-img/gallery-6.jpg"><img src="moddesk-img/gallery-6.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+  <a href="moddesk-img/gallery-6.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Integrated Home Office</h3>
+    <p class="text-lg text-amber-300 font-bold mt-2">(Ultra Plan👑)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group" data-aos="zoom-out-up">
+   <a href="moddesk-img/gallery-7.jpg"><img src="moddesk-img/gallery-7.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+   <a href="moddesk-img/gallery-7.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Riser Kit</h3>
+    <p class="text-lg text-red-200 font-bold mt-2">(Pro Plan⭐)</p>
+  </div></a>
+</div>
+
+       <div class="relative mb-4 overflow-hidden rounded-2xl group" data-aos="zoom-out-up">
+   <a href="moddesk-img/gallery-8.jpg"><img src="moddesk-img/gallery-8.jpg" 
+       alt="Product" 
+       class="w-full rounded-2xl transition-transform duration-500 group-hover:scale-105" /></a>
+
+   <a href="moddesk-img/gallery-8.jpg"><div class="absolute inset-0 flex flex-col items-center justify-center
+              bg-white/20 backdrop-blur-md 
+              -translate-x-full opacity-0
+              transition-all duration-500 
+              group-hover:translate-x-0 group-hover:opacity-100">
+    <h3 class="text-xl font-semibold text-white drop-shadow">The Midnight Coder's Retreat</h3>
+    <p class="text-lg text-amber-400 font-bold mt-2">(Ultra Plan👑)</p>
+  </div></a>
+</div>
+
+</div>
+        
+      </div>
+    </section>
+
+    <!--gallery section end here-->
+
+    <!--client section start here-->
+
+    <section id="client-section" class="bg-gradient-to-br to-[#1D0524] from-[#151523] w-full mt-[5rem]">
+      <div class="client-container w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-4 mt-[5rem] text-center lg:text-start" data-aos = "fade-up">
+
+        <div class="client-head text-amber-50 mt-4">
+          <h1 class="text-lg 2xl:text-4xl xl:text-3xl md:text-2xl">What Our Clients Say
+</h1>
+    <p class="text-sm md:text-lg xl:text-lg mt-3">Trusted by creators, professionals, and desk enthusiasts worldwide
+</p>
+        </div>
+<div class=" relative overflow-hidden w-full mt-7 px-3 py-6" id="sliders">
+  <div class="slides-track flex transition-transform duration-700 ease-in-out gap-7">
+     <div class="slides flex-shrink-0 w-[95%] sm:w-[48%] lg:w-[31%] px-3  bg-[#1D0524] rounded-2xl p-4 [box-shadow:0px_4px_11.7px_3px_#E834EB] text-amber-50 italic">
+
+
+      <div> <q><p>
+        MODDESK completely transformed my workspace. The curated accessories and design advice made it effortless — now my desk feels like my own creative studio.
+      </p></q></div>
+      <div class=" flex gap-4">
+        <div ><img src="moddesk-img/Client-one.jpg" alt="" class="rounded-full w-15 h-14 "></div>
+       <div><h2>Arjun Mehta</h2>
+        <p class="text-sm">Product Designer</p></div> 
+      </div>
+    </div>
+     <div class="slides flex-shrink-0 w-[95%] sm:w-[48%] lg:w-[31%] px-3  bg-[#1D0524] rounded-2xl p-4 [box-shadow:0px_4px_11.7px_3px_#E834EB] text-amber-50 italic">
+
+
+      <div> <q><p>
+        As a full-time YouTuber, I needed a setup that looked great on camera and stayed functional. MODDESK delivered beyond expectations. It’s both aesthetic and practical.
+      </p></q></div>
+      <div class=" flex gap-4">
+        <div ><img src="moddesk-img/Client-three.png" alt="" class="rounded-full w-15 h-14 "></div>
+       <div><h2>Neha Kapoor</h2>
+        <p class="text-sm">content Creator</p></div> 
+      </div>
+    </div>
+     <div class="slides flex-shrink-0 w-[95%] sm:w-[48%] lg:w-[31%] px-3  bg-[#1D0524] rounded-2xl p-4 [box-shadow:0px_4px_11.7px_3px_#E834EB] text-amber-50 italic">
+
+
+      <div> <q><p>
+        I never realized how much a good desk setup could improve my productivity. The Ultra package saved me time and gave me a setup I genuinely love working at every day.
+      </p></q></div>
+      <div class=" flex gap-4">
+        <div ><img src="moddesk-img/Client-two.jpg" alt="" class="rounded-full w-15 h-14 "></div>
+       <div><h2>Rohan Iyer</h2>
+        <p class="text-sm">Software Engineer
+    </p></div> 
+      </div>
+    </div>
+     <div class="slides flex-shrink-0 w-[95%] sm:w-[48%] lg:w-[31%] px-3  bg-[#1D0524] rounded-2xl p-4 [box-shadow:0px_4px_11.7px_3px_#E834EB] text-amber-50 italic">
+
+
+      <div> <q><p>
+        As a full-time YouTuber, I needed a setup that looked great on camera and stayed functional. MODDESK delivered beyond expectations. It’s both aesthetic and practical.
+      </p></q></div>
+      <div class=" flex gap-4">
+        <div ><img src="moddesk-img/gallery-3.jpg" alt="" class="rounded-full w-15 h-14 "></div>
+       <div><h2>Neha Kapoor</h2>
+        <p class="text-sm">content Creator</p></div> 
+      </div>
+    </div>
+     <div class="slides flex-shrink-0 w-[95%] sm:w-[48%] lg:w-[31%] px-3  bg-[#1D0524] rounded-2xl p-4 [box-shadow:0px_4px_11.7px_3px_#E834EB] text-amber-50 italic">
+
+
+      <div> <q><p>
+        MODDESK completely transformed my workspace. The curated accessories and design advice made it effortless — now my desk feels like my own creative studio.
+      </p></q></div>
+      <div class=" flex gap-4">
+        <div ><img src="moddesk-img/gallery-5.jpg" alt="" class="rounded-full w-15 h-14 "></div>
+       <div><h2>Arjun Mehta</h2>
+        <p class="text-sm">Product Designer</p></div> 
+      </div>
+    </div>
+     <div class="slides flex-shrink-0 w-[95%] sm:w-[48%] lg:w-[31%] px-1  bg-[#1D0524] rounded-2xl p-4 [box-shadow:0px_4px_11.7px_3px_#E834EB] text-amber-50 italic">
+
+
+      <div> <q><p>
+        I never realized how much a good desk setup could improve my productivity. The Ultra package saved me time and gave me a setup I genuinely love working at every day.
+      </p></q></div>
+      <div class=" flex gap-4">
+        <div ><img src="moddesk-img/gallery-8.jpg" alt="" class="rounded-full w-15 h-14 "></div>
+       <div><h2>Rohan Iyer</h2>
+        <p class="text-sm">Software Engineer
+    </p></div> 
+      </div>
+    </div>
+</div>
+</div>
+
+      </div>
+    </section>
+
+<!---client section end here-->
+
+<!--plans-section start here-->
+
+ <section id="plans-section" class="bg-gradient-to-br to-[#1D0524] from-[#151523] w-full mt-[5rem]">
+      <div class="plans-container w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-4 mt-[5rem] text-center lg:text-start" data-aos = "fade-up"   data-aos-duration="3000">
+
+        <div class="client-head text-amber-50 mt-4">
+          <h1 class="text-lg 2xl:text-4xl xl:text-3xl md:text-2xl">Flexible Plans for Every Creator
+</h1>
+    <p class="text-sm md:text-lg xl:text-lg mt-3">Start small, grow big, or go all-in with our premium MODDESK experience — the choice is yours.
+</p>
+        </div>
+
+<div class="package-container block md:flex  text-amber-50 mt-[4rem] mb-[4rem]">
+  <div class="besic bg-[#1D0524] rounded-2xl p-4 w-full md:w-2xl shadow-[0_2px_6px_1px_rgba(255,102,109,0.3)] h-max mt-6 md:mt-0"><div class="plans-head text-center"><h2 class="lg:text-3xl text-lg">Basic Plan</h2>
+  <p class="text-sm lg:text-lg">Affordable Starter setup</p>
+    <button
+                class="cursor-pointer bg-gradient-to-br from-pink-500 to-fuchsia-500 rounded-2xl p-2 w-full text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-fuchsia-500-500"
+              >
+                $99.99
+              </button>
+  </div>
+
+  <ul class="">
+    <li class="p-4">✅ Curated starter accessories (mouse pad, cable organizer, desk lamp)</li>
+    <li class="p-4">✅ Digital setup guide (DIY assembly instructions)</li>
+    <li class="p-4">✅ Standard support (email)</li>
+    <li class="p-4">✅ Access to design inspiration gallery</li>
+  </ul>
+    <div class="btn mt-8 items-center justify-center text-center">
+              <button
+                class="cursor-pointer bg-fuchsia-600 rounded-2xl p-2 w-35 md:w-50 text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-fuchsia-500"
+              >
+                Select Basic
+              </button>
+            </div>
+</div>
+  <div class="ultra bg-[#1D0524] rounded-2xl p-4 w-full md:w-2xl shadow-[0px_4px_11.7px_3px_#FF6600] 
+before:absolute before:inset-0 before:rounded-2xl before:bg-[radial-gradient(circle,rgba(255,102,0,0.5)_0%,transparent_70%)] before:blur-xl before:-z-10 transition-transform duration-300 min-h-max md::transform md::-translate-y-1 md:scale-105 mt-6 md:mt-0">
+      <div class="plans-head text-center"><h2 class="lg:text-3xl text-lg">Ultra Plan👑</h2>
+  <p class="text-sm lg:text-lg">Full service, zero hassle</p>
+  <button
+                class="cursor-pointer bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl p-2 w-full text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-orange-500"
+              >
+                $249.99
+              </button>
+  </div>
+
+  <ul>
+    <li class="p-4">✅ All premium accessories included</li>
+    <li class="p-4">✅ On-site installation & assembly by our team</li>
+    <li class="p-4">✅ Custom desk design (tailored to your space & style)</li>
+    <li class="p-4">✅ Lifetime premium support</li>
+    <li class="p-4">✅ Free yearly upgrade consultation</li>
+    <li class="p-4">✅ Exclusive limited-edition accessories</li>
+  </ul>
+  <div class="btn mt-8 items-center justify-center text-center">
+              <button
+                class="cursor-pointer bg-orange-600 rounded-2xl p-2 w-35 md:w-50 text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-orange-500"
+              >
+                Select Ultra
+              </button>
+            </div>
+  </div>
+
+  <div class="pro bg-[#1D0524] rounded-2xl p-4 w-full md:w-2xl shadow-[0_3px_8px_2px_rgba(255,184,0,0.5)] max-h-min mt-6 md:mt-0">
+    <div class="plans-head text-center"><h2 class="lg:text-3xl text-lg">Pro Plan⭐</h2>
+  <p class="text-sm lg:text-lg">Balanced for creators</p>
+    <button
+                class="cursor-pointer bg-gradient-to-br from-yellow-500 to-amber-600 rounded-2xl p-2 w-full text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-orange-500"
+              >
+                $149.99
+              </button>
+  </div>
+
+  <ul>
+    <li class="p-4">✅ Premium accessories (ergonomic chair, monitor stand, desk mat, lighting kit)</li>
+    <li class="p-4">✅ Personalized design consultation (online call)</li>
+    <li class="p-4">✅ Step-by-step assembly video guide</li>
+    <li class="p-4">✅ Priority support (chat & email)</li>
+    <li class="p-4">✅ Free monthly inspiration pack (wallpapers, setup tips)</li>
+  </ul>
+
+  <div class="btn mt-8 items-center justify-center text-center">
+              <button
+                class="cursor-pointer bg-yellow-600 rounded-2xl p-2 w-30 md:w-50 text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-yellow-500"
+              >
+                Select Pro
+              </button>
+            </div>
+  </div>
+
+</div>
+
+      </div>
+ </section>
+
+
+<!--plasn-section end here-->
+
+<!--cta banner sectin start here-->
+
+
+ <section id="cta-banner" class="bg-gradient-to-br to-[#1D0524] from-[#151523] w-full mt-[6rem]">
+      <div class="cta-banner-container w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-4 text-center lg:text-start"data-aos = "fade-up"   data-aos-duration="3000">
+        <div class="cta-items block lg:flex md:flex  justify-center lg:justify-between items-center h-fit lg:h-50">
+        <!--left-->
+        <div>  <img src="moddesk-img/poligon.png" alt="cta moniter image" class="lg:w-80 md:w-80 w-full"></div>
+      
+
+        <!--right-->
+        <div class="text-amber-50">  <h1 class="lg:text-4xl text-lg">transform Your workspace today with Moddesk</h1>
+              <button
+                class="cursor-pointer bg-fuchsia-600 rounded-2xl p-2 w-30 md:w-40 mt-5 text-lg font-bold text-amber-50 shadow-2xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-fuchsia-500"
+              >
+                Contact
+              </button>
+            </div>
+
+      
+
+        </div>
+      </div>
+</section>
+
+
+<!--cta section end here-->
+
+<!--footer start here-->
+
+ <section
+  id="footer-section"
+  class="bg-gradient-to-l to-[#1D0524] from-[#2F244E] w-full mt-[5rem]"
+>
+  <div
+    class="footer-container w-[370px] 2xl:w-[1350px] xl:w-[1200px] lg:w-[1010px] md:w-[700px] sm:w-[600px] mx-auto p-6 mt-[5rem] text-center lg:text-start"
+  >
+    <!-- Header -->
+    <div class="footer-header"></div>
+
+    <!-- Top text -->
+    <div class="footer-content text-amber-50 mt-5">
+      <h1 class="text-lg 2xl:text-5xl xl:text-3xl md:text-2xl font-semibold leading-snug">
+        Design your perfect desk. Work smarter, live better
+      </h1>
+      <button
+        class="cursor-pointer bg-pink-600 rounded-2xl mt-6 px-6 py-2 text-lg font-bold text-amber-50 shadow-xl hover:bg-gradient-to-r hover:from-pink-700 hover:to-yellow-500 transition-all duration-300"
+      >
+        Select
+      </button>
+    </div>
+
+    <!-- Footer Grid -->
+   <div class="footer-grid grid lg:grid-cols-[1fr_1fr_1fr_auto] md:grid-cols-2 grid-cols-1 gap-y-10 gap-x-6 mt-[5rem] items-start text-center md:text-start">
+
+  <!-- Brand -->
+  <div class="footer-logo w-full">
+    <h1 class="text-red-500 text-2xl lg:text-5xl md:text-3xl font-bold">MODDESK</h1>
+    <p class="text-sm md:text-lg xl:text-lg mt-3 text-amber-50 leading-relaxed">
+      Curated desk setups, made simple.
+    </p>
+  </div>
+
+  <!-- Navigation 1 -->
+  <div class="link-one text-lg text-amber-50 w-full">
+    <ul class="link-lists space-y-2">
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#home">Home</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#why-moddesk">Why Moddesk</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#How-moddesk">How Moddesk</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#Gallery">Gallery</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#clients">Clients Review</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#package">Package</a></li>
+    </ul>
+  </div>
+
+  <!-- Navigation 2 -->
+  <div class="link-two text-lg text-amber-50 w-full">
+    <ul class="link-lists space-y-2">
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#faq">FAQ</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#terms">Terms & Conditions</a></li>
+      <li class="hover:border-b-2 border-red-600 transition-all hover:scale-105"><a href="#privacy">Privacy Policy</a></li>
+    </ul>
+  </div>
+
+  <!-- Social Media -->
+  <div class="social-media flex flex-col items-center lg:items-end justify-start w-full space-y-3 mt-2 lg:mt-0">
+    <h2 class="text-lg font-semibold text-amber-50 mb-1">Follow Us</h2>
+    <div class="flex flex-row lg:flex-col items-center justify-start gap-4">
+      <a href="#" class="hover:scale-110 transition-transform">
+        <img src="moddesk-img/instagram.png" alt="instagram" class="w-10 lg:w-11" />
+      </a>
+      <a href="#" class="hover:scale-110 transition-transform">
+        <img src="moddesk-img/youtube.png" alt="youtube" class="w-10 lg:w-11" />
+      </a>
+      <a href="#" class="hover:scale-110 transition-transform">
+        <img src="moddesk-img/linkedin.png" alt="linkedin" class="w-10 lg:w-11" />
+      </a>
+    </div>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<!-- Copy Section -->
+<section
+  id="copy-section"
+  class="bg-gradient-to-br to-[#1D0524] from-[#151523] flex flex-wrap justify-center items-center gap-6 p-4 text-center text-amber-50 border-t border-[#2F244E]"
+>
+  <div class="copy-left">
+    <p class="text-sm lg:text-lg">©️ 2025 MODDESK. All rights reserved.</p>
+  </div>
+  <div class="copy-right">
+    <p class="text-sm lg:text-lg">"Made with 💖 by Abhishek"</p>
+  </div>
+</section>
+
+
+
+<!--footer end here-->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+      AOS.init();
+</script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
